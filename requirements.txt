@@ -1,0 +1,18 @@
+# Bot IA Messenger - Dépendances Python
+
+# Serveur Web
+flask==3.0.0
+gunicorn==21.2.0
+
+# HTTP Client
+requests==2.31.0
+
+# LLM Integrations
+openai==1.6.1
+google-generativeai==0.3.2
+
+# Configuration
+python-dotenv==1.0.0
+
+# Utilitaires
+pyngrok==7.0.0  # Pour les tests locaux
